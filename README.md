@@ -4,7 +4,7 @@ Generate ATS-friendly PDF resumes instantly
 from a clean web interface.
 
 ## Live Demo
-[Click here](YOUR_STREAMLIT_URL)
+[Click here](https://resume-builder-jv8abcvdr4ockec9fc7ah7.streamlit.app)
 
 ## Features
 - 4 professional color themes
